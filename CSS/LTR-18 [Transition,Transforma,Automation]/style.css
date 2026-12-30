@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    overflow: hidden;
 }
 
 .box{
@@ -19,12 +20,75 @@
 
      /* transform: translateX(100px); */
      /* transform: translateY(100px); */
+
+     animation: name duration timing-function delay iteration-count direction fill-mode;
+    /* animation-name: sneha; */
+
+    animation-name: dhruv;
+    animation-duration: 3s;
+    animation-iteration-count: 5;
+    animation-direction: alternate;
+
+    position: absolute;
+    
 }
+
+@keyframes sneha{
+    from{
+        background-color: red;
+
+    }
+
+    to{
+        background-color: green;
+        transform: translate(50px,50px) ;
+
+    }
+
+}
+
+
+@keyframes dhruv{
+     0%{
+       background-color: red;
+
+       left: 0%;
+     }
+
+     25%{
+      background-color: purple;
+      /* width: 1000px; */
+
+     }
+
+     50%{
+   background-color: pink;
+
+     }
+
+     75%{
+        background-color: yellow;
+       /* width: 500px; */
+
+     }
+
+     100%{
+        background-color: green;
+        /* transform: translate(50px,50px); */
+      /* width: 700px; */
+       left: 100%;
+     }
+
+
+}
+
+
+
 
 .container:hover >div {
     /* background-color: purple; */
      /* width: 800px; */
-   transform: translate(100px,100px)  scaleX(0.5);
+   /* transform: translate(100px,100px)  scaleX(0.5); */
    /* transform: scaleX(2); */
 
    
@@ -63,8 +127,28 @@
     margin:50px;
     cursor: pointer;
     transition-duration: 0.6s;
+
+    animation: nitin 2s linear 0s infinite ;
+
 }
-.btn:hover{
+
+
+@keyframes nitin{
+    from{
+
+
+    }
+
+    to{
+       /* transform:translate(0,5px) scale(1.2) rotate(360deg) ; */
+         transform: rotate(360deg);
+    }
+
+
+}
+
+
+/* .btn:hover{
     transform:translate(0,5px) scale(1.2) rotate(360deg) skew(60deg);
     box-shadow: 0px 10px 10px rgb(197, 102, 102);
-}
+} */
